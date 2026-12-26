@@ -35,5 +35,5 @@ Keep changes on a branch and report verification gaps with the deliverable.
 Update the user-facing README when behavior changes. Store consequential choices
 with their reasons, rather than maintaining duplicate completion tables.
 
-Legacy backlog records remain in `.beads/`; their historical Phase labels are
+Legacy backlog records are in the [task index](.scratch/README.md); their historical Phase labels are
 not the current product plan. Old documentation is recoverable at `ce70fef`.

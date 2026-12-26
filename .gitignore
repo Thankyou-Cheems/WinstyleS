@@ -93,3 +93,7 @@ src-tauri/target/
 frontend/dist/
 src-tauri/gen/
 vsconfig.json
+
+/.beads/
+/.dolt/
+/.beads-credential-key
