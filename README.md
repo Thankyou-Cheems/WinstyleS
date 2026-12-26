@@ -25,6 +25,8 @@ PowerToys、独立漂移巡检和跨会话恢复管理是后续方向。
 
 ## 从源码运行
 
+GitHub Releases 中的开发包早于本页的逐项导入和撤回功能。要使用这些功能，请从当前 `main` 分支启动本地界面。
+
 ```powershell
 git clone https://github.com/Thankyou-Cheems/WinstyleS.git
 cd WinstyleS
